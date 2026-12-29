@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "frameshot"
-version = "0.1.0"
+version = "1.0.0"
 name = "Frameshot"
 tagline = "Create driver-based camera rigs around any collection"
 maintainer = "Frameshot Contributors"

@@ -4,7 +4,7 @@
 
 **Create editable, driver-based camera rigs around any Blender collection in one click.**
 
-[![Version](https://img.shields.io/badge/version-0.1.0-emerald.svg?style=flat-square)](https://github.com/loud-thunder/frameshot)
+[![Version](https://img.shields.io/badge/version-1.0.0-emerald.svg?style=flat-square)](https://github.com/loud-thunder/frameshot/releases)
 [![Blender](https://img.shields.io/badge/Blender-4.2%2B%20%7C%205.2%20LTS-orange.svg?style=flat-square)](https://www.blender.org/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg?style=flat-square)](https://www.python.org/)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg?style=flat-square)](blender_manifest.toml)
@@ -48,8 +48,8 @@ Clone the repository, build the extension package, and install + enable it in yo
 ```bash
 git clone https://github.com/loud-thunder/frameshot.git
 cd frameshot
-blender --command extension build --source-dir . --output-filepath /tmp/frameshot-0.1.0.zip
-blender --command extension install-file -r user_default -e /tmp/frameshot-0.1.0.zip
+blender --command extension build --source-dir . --output-filepath /tmp/frameshot-1.0.0.zip
+blender --command extension install-file -r user_default -e /tmp/frameshot-1.0.0.zip
 ```
 
 > [!NOTE]
@@ -57,7 +57,7 @@ blender --command extension install-file -r user_default -e /tmp/frameshot-0.1.0
 
 ### Via Blender Preferences UI
 
-1. Build the `.zip` using `blender --command extension build --source-dir . --output-filepath frameshot-0.1.0.zip`.
+1. Build the `.zip` using `blender --command extension build --source-dir . --output-filepath frameshot-1.0.0.zip`.
 2. In Blender, open **Edit → Preferences → Get Extensions**.
 3. Click the dropdown menu (**⌄**) → **Install from Disk...** and select the `.zip` file.
 

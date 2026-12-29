@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "frameshot"
+version = "0.1.0"
+name = "Frameshot"
+tagline = "Create driver-based camera rigs around any collection"
+maintainer = "Frameshot Contributors"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Camera", "Animation", "Rigging"]
